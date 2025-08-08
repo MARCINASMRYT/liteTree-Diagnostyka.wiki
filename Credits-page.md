@@ -1,7 +1,7 @@
 
 ---
 
-## **7. Credits.md**
+## **7. Credits.md/page**
 ```markdown
 # Autorzy
 
