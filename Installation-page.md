@@ -10,3 +10,13 @@ Program wymaga biblioteki `cryptography`.
 Zainstaluj ją poleceniem:
 ```bash
 pip install cryptography
+```
+**Uruchomienie programu**
+Pobierz pliki projektu
+
+Uruchom terminal w folderze z projektem
+
+Wpisz:
+```bash
+python diagnostyka.py
+```
