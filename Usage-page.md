@@ -26,4 +26,4 @@ Program wykonuje:
 - `pnputil /enum-drivers` – lista sterowników
 - `sfc /scannow` – weryfikacja integralności plików
 
-Wyniki mogą być zapisane do `diagnostyka_wynik.txt` (jeżeli opcja jest włączona).
+Wyniki mogą być zapisane do `diagnostyka_wynik.txt` (jeżeli opcja jest włączona lub nie).
